@@ -20,14 +20,14 @@ const phases = [
     title: 'Tasarım & Planlama',
     desc: 'Aerodinamik analizler, sistem mimarisi ve teknik dokümanların hazırlanması.',
     icon: Rocket,
-    done: true,
+    done: false,
   },
   {
     phase: '02',
     title: 'İmalat & Üretim',
     desc: 'Karbon fiber gövde üretimi, elektronik entegrasyon ve montaj süreçleri.',
     icon: Star,
-    done: true,
+    done: false,
   },
   {
     phase: '03',
