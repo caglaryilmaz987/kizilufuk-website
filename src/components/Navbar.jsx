@@ -51,12 +51,12 @@ export default function Navbar() {
         </a>
 
         {/* Desktop Nav */}
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden lg:flex items-center gap-6">
           {navLinks.map((link) => (
             <li key={link.href}>
               <a
                 href={link.href}
-                className="text-sm text-gray-400 hover:text-white transition-colors duration-200 relative group"
+                className="text-sm text-gray-400 hover:text-white transition-colors duration-200 relative group whitespace-nowrap"
               >
                 {link.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-px bg-crimson-500 group-hover:w-full transition-all duration-300" />
@@ -68,14 +68,14 @@ export default function Navbar() {
         {/* CTA */}
         <a
           href="#contact"
-          className="hidden md:block btn-primary text-sm py-2 px-5"
+          className="hidden lg:block btn-primary text-sm py-2 px-5 whitespace-nowrap"
         >
           Bizimle İletişime Geç
         </a>
 
-        {/* Mobile Menu Button */}
+        {/* Mobile Menu */}
         <button
-          className="md:hidden text-gray-300 hover:text-white"
+          className="lg:hidden text-gray-300 hover:text-white"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -84,7 +84,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {menuOpen && (
-        <div className="md:hidden bg-dark-800/95 backdrop-blur-lg border-t border-white/5 px-4 py-6 space-y-4">
+        <div className="lg:hidden bg-dark-800/95 backdrop-blur-lg border-t border-white/5 px-4 py-6 space-y-4">
           {navLinks.map((link) => (
             <a
               key={link.href}

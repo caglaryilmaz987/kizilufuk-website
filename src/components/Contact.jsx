@@ -82,7 +82,7 @@ export default function Contact() {
               encType="text/plain"
               className="space-y-5"
             >
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-gray-400 text-xs mb-2 font-medium">Ad Soyad</label>
                   <input

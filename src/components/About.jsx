@@ -77,13 +77,13 @@ export default function About() {
           {stats.map((stat, i) => (
             <div
               key={stat.label}
-              className={`glass-card p-6 text-center card-hover transition-all duration-700 ${
+              className={`glass-card p-4 md:p-6 text-center card-hover transition-all duration-700 ${
                 inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
               style={{ transitionDelay: `${i * 100}ms` }}
             >
-              <div className="text-2xl md:text-3xl font-black gradient-text mb-1">{stat.value}</div>
-              <div className="text-gray-400 text-sm">{stat.label}</div>
+              <div className="text-lg sm:text-2xl md:text-3xl font-black gradient-text mb-1 break-words leading-tight">{stat.value}</div>
+              <div className="text-gray-400 text-xs sm:text-sm">{stat.label}</div>
             </div>
           ))}
         </div>
